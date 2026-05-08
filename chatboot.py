@@ -3,7 +3,7 @@
 import streamlit as st
 from groq import Groq
 
-modelo_ia = Groq(api_key="sua chave_aqui")
+modelo_ia = Groq(api_key=st.secrets["GROQ_API_KEY"])
 st.write("# CHATBOT COM IA")
 
 # INICIALIZA A LISTA DE MENSAGENS
